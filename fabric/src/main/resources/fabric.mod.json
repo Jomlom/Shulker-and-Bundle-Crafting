@@ -13,12 +13,15 @@
     "license": "${license}",
     "icon": "${mod_id}.png",
     "environment": "*",
+    "mixins": [
+        "${mod_id}.mixins.json"
+    ],
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
         "fabric-api": "*",
         "minecraft": ">=26.1 <26.2",
         "java": ">=${java_version}",
-        "recipebookaccess": ">=1.4.0"
+        "recipebookaccess": ">=1.5.0"
     },
     "breaks": {
         "nearbycrafting": "*"
