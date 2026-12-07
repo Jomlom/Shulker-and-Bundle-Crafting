@@ -20,4 +20,9 @@ public abstract class CraftingMenuMixin implements RecipeBookInventoryProvider {
     public List<Container> getInventoriesForAutofill() {
         return CarriedContainers.of(player.getInventory());
     }
+
+    @Override
+    public boolean persistentInventory() {
+        return ((Object) this).getClass() != CraftingMenu.class;
+    }
 }
