@@ -21,5 +21,6 @@ public abstract class AbstractFurnaceMenuMixin implements RecipeBookInventoryPro
 
     @Override
     public boolean persistentInventory() {
+        return true;
     }
 }
