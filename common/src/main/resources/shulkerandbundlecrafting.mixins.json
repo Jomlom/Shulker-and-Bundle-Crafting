@@ -4,6 +4,7 @@
   "package": "com.jomlom.shulkerandbundlecrafting.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "AbstractFurnaceMenuMixin",
     "CraftingMenuMixin",
     "InventoryMenuMixin"
   ],
